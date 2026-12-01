@@ -40,53 +40,52 @@ function Projects() {
 
           <h2 className="gallery-title">Proyectos 2026</h2>
 
-          {/* TARJETA ASHES OF MIND */}
-          <motion.article
-            className="project-card"
-            initial={{ opacity: 0, y: 35 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.2 }}
-            transition={{ duration: 0.7 }}
-          >
+          <motion.section
+          className="tidy-card"
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{ duration: 0.7 }}
+        >
+          {/* INFORMACIÓN DEL PROYECTO */}
+          <div className="tidy-info">
 
-            {/* INFORMACIÓN */}
-            <div className="project-info">
+            <h2>Mecánicas Ashes of Mind</h2>
 
-              <h3>Mecánicas Ashes of Mind</h3>
+            <div className="tidy-divider"></div>
 
-              <div className="project-divider"></div>
+            <p>
+              Ashes of Mind es un proyecto de terror psicológico
+              que presenta la historia de un protagonista atrapado
+              dentro de un espacio fragmentado, representado como
+              un hospital psiquiátrico abandonado. En este entorno,
+              la realidad se distorsiona constantemente, reflejando
+              recuerdos incompletos, emociones reprimidas y
+              conflictos internos, mientras una entidad desconocida
+              acecha en la oscuridad.
+              
+            </p>
 
-              <p>
-                Ashes of Mind es un proyecto de terror psicológico
-                que presenta la historia de un protagonista atrapado
-                dentro de un espacio fragmentado, representado como
-                un hospital psiquiátrico abandonado. En este entorno,
-                la realidad se distorsiona constantemente, reflejando
-                recuerdos incompletos, emociones reprimidas y
-                conflictos internos, mientras una entidad desconocida
-                acecha en la oscuridad.
-              </p>
+            <Link to="/proyecto1" className="tidy-button">
+              Explorar Proyecto
+              <ArrowRight size={18} />
+            </Link>
 
-              <Link to="/Proyecto1" className="project-button">
-                Explorar Proyecto
-                <ArrowRight size={16} />
-              </Link>
+          </div>
 
-            </div>
 
-            {/* IMAGEN */}
-            <div className="project-image-container">
+          <div className="tidy-image-container">
 
-              <img
-                src={`${import.meta.env.BASE_URL}images/ashes-of-mind.png`}
-                alt="Ashes of Mind - Mecánica de cordura"
-                className="project-image"
-              />
 
-            </div>
+            <img
+              src={`${import.meta.env.BASE_URL}images/ashes-of-mind.png`}
+              className="tidy-image"
+            />
 
-          </motion.article>
+          </div>
 
+        </motion.section>
+        
         </section>
 
         <motion.section
@@ -100,6 +99,50 @@ function Projects() {
           <div className="tidy-info">
 
             <h2>Tidy Up!</h2>
+
+            <div className="tidy-divider"></div>
+
+            <p>
+              Tidy Up! es un juego de realidad virtual para celulares
+              Android, utilizando un visor Google Cardboard. El jugador
+              aparece en el pasillo de una casa donde conoce al pequeño
+              Timy, un pingüino que necesita ayuda para ordenar su cuarto.
+              Para ayudarlo debe explorar su cuarto, encontrar los
+              juguetes desordenados y guardarlos en el cajón de juguetes.
+            </p>
+
+            <Link to="/proyecto2" className="tidy-button">
+              Explorar Proyecto
+              <ArrowRight size={18} />
+            </Link>
+
+          </div>
+
+
+          <div className="tidy-image-container">
+
+
+            <img
+              src={`${import.meta.env.BASE_URL}images/tidy-up.png`}
+              alt="Logo de Tidy Up!"
+              className="tidy-image"
+            />
+
+          </div>
+
+        </motion.section>
+
+        <motion.section
+          className="tidy-card"
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{ duration: 0.7 }}
+        >
+          {/* INFORMACIÓN DEL PROYECTO */}
+          <div className="tidy-info">
+
+            <h2>si</h2>
 
             <div className="tidy-divider"></div>
 
