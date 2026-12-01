@@ -12,30 +12,23 @@ import Navbar from "../components/Navbar";
 import "./proyecto1.css";
 import "./proyecto2.css";
 
-// =================================
-// IMÁGENES DEL CARRUSEL
-// =================================
-
-// Cuando tengas las imágenes, agrega sus nombres aquí.
-// Se buscarán en: public/images/projects/tidy-up/gallery/
-
 const galleryImages = [
-  // {
-  //   src: "tidy-01.webp",
-  //   alt: "Vista del primer nivel de Tidy Up"
-  // },
-  // {
-  //   src: "tidy-02.webp",
-  //   alt: "Exploración de la habitación"
-  // },
-  // {
-  //   src: "tidy-03.webp",
-  //   alt: "Interacción con los juguetes"
-  // },
-  // {
-  //   src: "tidy-04.webp",
-  //   alt: "Sistema de búsqueda de juguetes"
-  // },
+   {
+     src: "tidy-01.png",
+     alt: "Vista del primer nivel de Tidy Up"
+   },
+ {
+     src: "tidy-02.png",
+     alt: "Exploración de la habitación"
+   },
+   {
+     src: "tidy-03.png",
+     alt: "Interacción con los juguetes"
+   },
+   {
+     src: "tidy-04.png",
+     alt: "Sistema de búsqueda de juguetes"
+   },
 ];
 
 function Proyecto2() {

@@ -15,19 +15,19 @@ import "./proyecto1.css";
 
 const galleryImages = [
   {
-    src: "proceso-01.webp",
+    src: "proceso-01.png",
     alt: "imagen epica 1",
   },
   {
-    src: "proceso-02.webp",
+    src: "proceso-02.png",
     alt: "Imagen epica 2",
   },
   {
-    src: "proceso-03.webp",
+    src: "proceso-03.png",
     alt: "imagen epica 3",
   },
   {
-    src: "proceso-04.webp",
+    src: "proceso-04.png",
     alt: "imagen epica 4",
   },
 ];
@@ -300,7 +300,7 @@ function Proyecto1() {
   <div className="sanity-behance">
 
     <a
-      href="https://www.behance.net/rubielrobles/"
+      href="https://www.behance.net/gallery/257677615/Mecanicas-Ashes-of-Mind-Portafolio-2026"
       target="_blank"
       rel="noopener noreferrer"
       className="behance-button"
@@ -421,7 +421,7 @@ function Proyecto1() {
   <div className="effects-behance">
 
     <a
-      href="https://www.behance.net/rubielrobles"
+      href="https://www.behance.net/gallery/257677615/Mecanicas-Ashes-of-Mind-Portafolio-2026"
       target="_blank"
       rel="noopener noreferrer"
       className="behance-button"

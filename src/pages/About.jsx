@@ -39,11 +39,7 @@ function About() {
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
           >
-            <img
-              src={getImage("profile.png")}
-              className="about-image"
-              alt="Fotografía de Felipe"
-            />
+
           </motion.div>
 
         </section>
