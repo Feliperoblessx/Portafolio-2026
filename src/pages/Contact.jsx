@@ -6,37 +6,26 @@ import { Mail, Globe, ArrowRight, ArrowUpRight } from "lucide-react";
 import Navbar from "../components/Navbar";
 import "./contact.css";
 
-/* =================================
-   DATOS DE CONTACTO
-   (cámbialos aquí y se actualiza toda la página)
-================================= */
+const EMAIL = "rubielfelipe9@gmail.com";
 
-const EMAIL = "feliperoblessx@gmail.com";
 
-// TODO: reemplaza TU-USUARIO por tus perfiles reales
 const SOCIALS = [
   {
     name: "LinkedIn",
-    url: "https://www.linkedin.com/in/TU-USUARIO",
+    url: "https://www.linkedin.com/in/felipe-robles-663724441/",
     icon: "linkedin",
   },
   {
     name: "Behance",
-    url: "https://www.behance.net/TU-USUARIO",
+    url: "https://www.behance.net/rubielrobles",
     icon: "behance",
   },
   {
     name: "Instagram",
-    url: "https://www.instagram.com/TU-USUARIO",
+    url: "https://www.instagram.com/felipe_roblessx",
     icon: "instagram",
   },
 ];
-
-/* =================================
-   ÍCONOS DE REDES
-   (lucide-react ya no incluye logos de marcas,
-   por eso van como SVG propios)
-================================= */
 
 function SocialIcon({ type }) {
   if (type === "linkedin") {
@@ -65,7 +54,6 @@ function SocialIcon({ type }) {
     );
   }
 
-  // Behance: se dibuja como texto
   return (
     <span className="behance-mark" aria-hidden="true">
       Bē
@@ -73,9 +61,6 @@ function SocialIcon({ type }) {
   );
 }
 
-/* =================================
-   PÁGINA
-================================= */
 
 function Contact() {
   const [form, setForm] = useState({
@@ -91,12 +76,6 @@ function Contact() {
     setSent(false);
   };
 
-  /*
-    GitHub Pages es un hosting estático: no puede recibir ni guardar
-    formularios. Por eso el botón abre el correo del visitante con el
-    mensaje ya escrito (mailto:). Si más adelante quieres envío directo,
-    se puede cambiar esta función por un servicio como Formspree.
-  */
   const handleSubmit = (event) => {
     event.preventDefault();
 
